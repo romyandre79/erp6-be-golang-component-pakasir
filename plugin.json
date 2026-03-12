@@ -1,0 +1,72 @@
+{
+    "componentname": "PakKasir",
+    "componenttitle": "PakKasir Payment Gateway",
+    "componentcategoryid": 11,
+    "componentclass": "fa-solid fa-cash-register",
+    "version": "0.0.0",
+    "createdby": "Prisma Data Abadi",
+    "input": 1,
+    "output": 1,
+    "details": [
+        {
+            "detailtype": "text",
+            "lable": "Project Slug",
+            "inputtype": "text",
+            "inputname": "project",
+            "inputdesc": "PakKasir Project Slug",
+            "order": 1
+        },
+        {
+            "detailtype": "text",
+            "lable": "API Key",
+            "inputtype": "text",
+            "inputname": "api_key",
+            "inputdesc": "PakKasir API Key",
+            "order": 2
+        },
+        {
+            "detailtype": "select",
+            "lable": "Action",
+            "inputtype": "select",
+            "inputname": "action",
+            "inputdesc": "Action to perform",
+            "order": 3,
+            "datasourcetype": "List",
+            "datasource": "transaction_create,payment_simulation,transaction_cancel,transaction_detail"
+        },
+        {
+            "detailtype": "select",
+            "lable": "Payment Method",
+            "inputtype": "select",
+            "inputname": "payment_method",
+            "inputdesc": "Payment method for transaction create",
+            "order": 4,
+            "datasourcetype": "List",
+            "datasource": "qris,cimb_niaga_va,bni_va,sampoerna_va,bnc_va,maybank_va,permata_va,atm_bersama_va,artha_graha_va,bri_va,paypal"
+        },
+        {
+            "detailtype": "text",
+            "lable": "Order ID",
+            "inputtype": "text",
+            "inputname": "order_id",
+            "inputdesc": "Invoice or Transaction ID",
+            "order": 5
+        },
+        {
+            "detailtype": "text",
+            "lable": "Amount",
+            "inputtype": "text",
+            "inputname": "amount",
+            "inputdesc": "Payment amount (without dots or spaces)",
+            "order": 6
+        },
+        {
+            "detailtype": "textarea",
+            "lable": "Transaction Data (JSON)",
+            "inputtype": "textarea",
+            "inputname": "transaction_data",
+            "inputdesc": "Additional JSON data for transaction (optional)",
+            "order": 7
+        }
+    ]
+}
